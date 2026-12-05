@@ -1,0 +1,236 @@
+{
+  "version": 2,
+  "scene": {
+    "repo": "tejaswigowda/test1",
+    "file": "one-neuron.json",
+    "branch": "main",
+    "commit": "a45df5d9b0177f0297adedfa6d751b73824e867d",
+    "hash": "sha256:66992d8fdd1eecb5d87d5dd54f6922de5f0c382780aa6583ee5ab2944bbcc74e"
+  },
+  "render": {
+    "mode": "offline",
+    "determinism": {
+      "frames": false,
+      "bytes": false,
+      "reasons": {
+        "frames": [
+          "not verified: the shuffled-order test was not run (set Verify to all frames)"
+        ],
+        "bytes": [
+          "a hardware encoder was chosen: its bytes are not promised to repeat (a choice; the frames are unaffected)",
+          "the frames are not established as deterministic"
+        ]
+      },
+      "verification": null
+    },
+    "encoder": {
+      "kind": "hardware",
+      "name": "WebCodecs VideoEncoder (H.264)",
+      "version": "Chromium 150",
+      "settings_hash": "sha256:5d0da13c70a7bc6f7dfc242e23c45422f12cc2623c006db84a426f0cd9931a76",
+      "threads": null,
+      "config": {
+        "codec": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "bitrate": 9331200,
+        "framerate": 30,
+        "avc": {
+          "format": "avc"
+        },
+        "latencyMode": "quality",
+        "hardwareAcceleration": "no-preference",
+        "keyEvery": 60
+      },
+      "stage": "master"
+    },
+    "renderer": "WebGLRenderer",
+    "device": "webgl2",
+    "fps": 30,
+    "frames": 2514,
+    "frame_range": [
+      0,
+      2513
+    ],
+    "duration_s": 83.8,
+    "width": 1920,
+    "height": 1080,
+    "seed": null,
+    "exporter": "strata-export/1.2.0",
+    "rendered_at": "2026-12-05T23:18:01.013Z",
+    "time_source_audit": {
+      "document": "guides/TIME_SOURCES.md",
+      "passed": true,
+      "confirmed": [
+        "no-clock-in-animated-quantities",
+        "no-delta-integration",
+        "no-previous-frame-reads",
+        "shell-wall-clock-loops"
+      ],
+      "live_when_present": [
+        "playback-running"
+      ]
+    }
+  },
+  "inputs": {
+    "end_card": {
+      "path": "endcard.png",
+      "sha256": "sha256:627edbcb74676879e3ead354ce1e1b0b0b4b86dfc772500c1e8547c559d41222",
+      "bytes": 89305,
+      "source": "https://strataeditor.dev/about/callcard/",
+      "stamp": "Strata v0.1.0",
+      "width": 2048,
+      "height": 1152
+    }
+  },
+  "outputs": {
+    "master": "master.m3u8",
+    "renditions": [
+      {
+        "name": "1080p30",
+        "width": 1920,
+        "height": 1080,
+        "bitrate_kbps": 3500,
+        "playlist": "1080p30/index.m3u8",
+        "segments": 14,
+        "max_segment_bytes": 2718612,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Chromium 150",
+          "settings_hash": "sha256:fe3f536a98049c264267fee8bec72620419844d83aa032338646b5352cfa3465",
+          "threads": null,
+          "config": {
+            "codec": "avc1.640028",
+            "width": 1920,
+            "height": 1080,
+            "bitrate": 3500000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      },
+      {
+        "name": "720p30",
+        "width": 1280,
+        "height": 720,
+        "bitrate_kbps": 1800,
+        "playlist": "720p30/index.m3u8",
+        "segments": 14,
+        "max_segment_bytes": 1386657,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Chromium 150",
+          "settings_hash": "sha256:7b2d4357ad7591988ff1201601e51fe78ccf1ea200bafe49a17e695a0d1d85b4",
+          "threads": null,
+          "config": {
+            "codec": "avc1.64001f",
+            "width": 1280,
+            "height": 720,
+            "bitrate": 1800000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      },
+      {
+        "name": "480p30",
+        "width": 854,
+        "height": 480,
+        "bitrate_kbps": 900,
+        "playlist": "480p30/index.m3u8",
+        "segments": 14,
+        "max_segment_bytes": 688534,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Chromium 150",
+          "settings_hash": "sha256:d03f24b0ca1945b518c92b6a8aa9e7973ffbb2cd6234a8e92b94289bb775117c",
+          "threads": null,
+          "config": {
+            "codec": "avc1.64001f",
+            "width": 854,
+            "height": 480,
+            "bitrate": 900000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      }
+    ],
+    "poster": "poster.jpg",
+    "captions": "captions.vtt",
+    "caption_tracks": [
+      {
+        "path": "captions.vtt",
+        "language": "en",
+        "source": "cues",
+        "cues_sha256": "sha256:43472731faa056647a8de31df7aac9d2f79e567fcda6e6306fa0440548acd8a5",
+        "structure_sha256": "sha256:a521f4fe4f414776b9fb0f6ccf1bb2334158431b9f5a2daa7d76242be0d20fc3",
+        "cue_count": 10,
+        "addressable": true,
+        "hls": "subs/en/index.m3u8"
+      }
+    ],
+    "manifest": {
+      "path": "files.sha256",
+      "algorithm": "sha256"
+    },
+    "frame_hashes": {
+      "path": "frame-hashes.txt",
+      "count": 2514,
+      "algorithm": "sha256",
+      "over": "raw RGB, 8 bits per channel, row by row, of the composited frame before encoding",
+      "root": "sha256:0d2e59d887c7be0a9e3c42e84bac5d97346d44b83e957c94b8ec120390465503"
+    },
+    "audio": null,
+    "audio_present": false,
+    "audio_absence": "The scene has no narration: no renderAudio, nothing dubbed, no WAV chosen. The master declares no audio group and no audio codec."
+  },
+  "checks": {
+    "segments_under_20mb": true,
+    "files_under_100mb": true,
+    "frame_count_matches_duration": true,
+    "encoder_recorded_per_rendition": true,
+    "master_matches_audio": true
+  },
+  "publication": {
+    "canonical": "https://strataeditor.dev/video/one-neuron/v1/",
+    "source": {
+      "repo": "tejaswigowda/renders",
+      "tag": "one-neuron/v1",
+      "path": "one-neuron"
+    },
+    "mirrors": [
+      "https://cdn.jsdelivr.net/gh/tejaswigowda/renders@one-neuron/v1/one-neuron/"
+    ],
+    "target": "generic",
+    "constraints": {
+      "max_file_bytes": 20971520,
+      "target_segment_s": 6
+    },
+    "size_bytes": 63266813
+  }
+}

@@ -1,0 +1,58 @@
+WEBVTT
+
+NOTE
+scene           tejaswigowda/test1@a45df5d one-neuron.json
+cues            sha256:43472731faa056647a8de31df7aac9d2f79e567fcda6e6306fa0440548acd8a5
+structure       sha256:a521f4fe4f414776b9fb0f6ccf1bb2334158431b9f5a2daa7d76242be0d20fc3
+source          cues
+language        en
+ids             authored
+exporter        strata-export/1.2.0
+
+cue-iqh8gjl
+00:00:01.300 --> 00:00:07.700
+One artificial neuron adds up its inputs
+and fires if the total is big enough.
+
+cue-4923jhm
+00:00:08.000 --> 00:00:14.100
+With two inputs, each pattern is a corner of a square,
+and a neuron is one straight cut.
+
+cue-tnjriqn
+00:00:14.400 --> 00:00:22.100
+Every cut lights up one pattern.
+Fourteen of the sixteen can be made this way.
+
+cue-qp5l0mo
+00:00:22.700 --> 00:00:29.800
+But light two opposite corners,
+and no cut works.
+
+cue-5ahzccp
+00:00:30.100 --> 00:00:37.100
+Both pairs share the same middle point,
+so no cut can put them on different sides.
+
+cue-qsm0exq
+00:00:37.800 --> 00:00:44.500
+With three inputs the corners make a cube,
+and the cut becomes a tilted plane.
+
+cue-6b6vs0r
+00:00:44.800 --> 00:00:57.300
+Each plane is one neuron. A hundred and four
+of the two hundred and fifty-six patterns can be made.
+
+cue-058phbs
+00:00:58.600 --> 00:01:06.200
+Add inputs, and the count explodes.
+
+cue-ewlghyt
+00:01:06.600 --> 00:01:15.800
+Nine inputs were counted in two thousand and six.
+Ten, in twenty twenty-six: about 4.7 sextillion.
+
+cue-i38goiu
+00:01:17.600 --> 00:01:21.700
+Made with Strata.
