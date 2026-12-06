@@ -4,8 +4,8 @@
     "repo": "tejaswigowda/test1",
     "file": "one-neuron.json",
     "branch": "main",
-    "commit": "a45df5d9b0177f0297adedfa6d751b73824e867d",
-    "hash": "sha256:e1132de5cf500cfc4addce8be1d03cff39694e4d63c7400cd2dc98573956e273"
+    "commit": "31be7fe82e056fc5d8164303850c72c5834aad72",
+    "hash": "sha256:a56cb06a095753c941d153a79dac7e6b608be2d0178a877adb26c6e65cde8cd9"
   },
   "render": {
     "mode": "offline",
@@ -47,17 +47,17 @@
     "renderer": "WebGLRenderer",
     "device": "webgl2",
     "fps": 30,
-    "frames": 2514,
+    "frames": 7062,
     "frame_range": [
       0,
-      2513
+      7061
     ],
-    "duration_s": 83.8,
+    "duration_s": 235.4,
     "width": 1920,
     "height": 1080,
     "seed": null,
     "exporter": "strata-export/1.2.0",
-    "rendered_at": "2026-12-05T23:33:47.130Z",
+    "rendered_at": "2026-12-06T20:09:43.893Z",
     "time_source_audit": {
       "document": "guides/TIME_SOURCES.md",
       "passed": true,
@@ -92,8 +92,8 @@
         "height": 1080,
         "bitrate_kbps": 3500,
         "playlist": "1080p30/index.m3u8",
-        "segments": 14,
-        "max_segment_bytes": 2713470,
+        "segments": 40,
+        "max_segment_bytes": 5362787,
         "encoder": {
           "kind": "hardware",
           "name": "WebCodecs VideoEncoder (H.264)",
@@ -123,8 +123,8 @@
         "height": 720,
         "bitrate_kbps": 1800,
         "playlist": "720p30/index.m3u8",
-        "segments": 14,
-        "max_segment_bytes": 1384744,
+        "segments": 40,
+        "max_segment_bytes": 2763425,
         "encoder": {
           "kind": "hardware",
           "name": "WebCodecs VideoEncoder (H.264)",
@@ -154,8 +154,8 @@
         "height": 480,
         "bitrate_kbps": 900,
         "playlist": "480p30/index.m3u8",
-        "segments": 14,
-        "max_segment_bytes": 687725,
+        "segments": 40,
+        "max_segment_bytes": 1373373,
         "encoder": {
           "kind": "hardware",
           "name": "WebCodecs VideoEncoder (H.264)",
@@ -187,9 +187,9 @@
         "path": "captions.vtt",
         "language": "en",
         "source": "manual",
-        "cues_sha256": "sha256:2bb69b8462835671b892df84811c6d2369807dbb2f59b6113d4095add3550b89",
-        "structure_sha256": "sha256:de3bafbcc5dbc43d546f5b7787b5f9bf1924cff32000ef1ec81b4a26a130decc",
-        "cue_count": 10,
+        "cues_sha256": "sha256:4fc3d1a0007bd08b7d105feebb714171d9a5cb7c1342b0fd96f4de7415fceaa9",
+        "structure_sha256": "sha256:ecc59d2e5f5b022b3afab2e836f78966a7755f72fb3b868101dc2fbf0d6ce030",
+        "cue_count": 34,
         "addressable": false,
         "hls": "subs/en/index.m3u8"
       },
@@ -197,9 +197,9 @@
         "path": "captions.es.vtt",
         "language": "es",
         "source": "manual",
-        "cues_sha256": "sha256:4fe56b18b707ed316b96f0609e737636306ac9c8f012a9d5cde58e22b35eb126",
-        "structure_sha256": "sha256:b82f6eff876737f1f7bcb32c860e61a511908b39a3a60be8b06f48ea9e52cb0e",
-        "cue_count": 10,
+        "cues_sha256": "sha256:877f8fffa2d4b9e12e0b94944ac16d75e37372ba7d8be9c53c97af640a803d65",
+        "structure_sha256": "sha256:d88538bc4068b9578993070d2c6f55912a1fd12fa5a07a2f5fa567f299270096",
+        "cue_count": 34,
         "addressable": false,
         "hls": "subs/es/index.m3u8"
       }
@@ -210,10 +210,10 @@
     },
     "frame_hashes": {
       "path": "frame-hashes.txt",
-      "count": 2514,
+      "count": 7062,
       "algorithm": "sha256",
       "over": "raw RGB, 8 bits per channel, row by row, of the composited frame before encoding",
-      "root": "sha256:e98a7b1a01a26d2139351bf4dc19585612c2aafa57079826f92775c4a19a6073"
+      "root": "sha256:a5598bdaff1f2153ce1ec3e8bf9297f4f0a104345bc4cc0194d5f5147cd1cd79"
     },
     "audio": {
       "name": "English",
@@ -223,12 +223,12 @@
       "channels": 2,
       "bitrate_kbps": 128,
       "playlist": "audio/index.m3u8",
-      "segments": 14,
-      "max_segment_bytes": 65569,
-      "duration_s": 83.818667,
+      "segments": 40,
+      "max_segment_bytes": 70544,
+      "duration_s": 235.413333,
       "source": {
         "path": "en.wav",
-        "sha256": "sha256:7191f4fbf47604f7611e89e59062eebad88a937165e3fa2bfd924c583ab52f86"
+        "sha256": "sha256:6d41b45e53461211e067edf89a08362ef682b5be8d1ef6c52c702dc0e38a6c8b"
       },
       "encoder_delay_samples": 2112
     },
@@ -241,12 +241,12 @@
         "channels": 2,
         "bitrate_kbps": 128,
         "playlist": "audio/es/index.m3u8",
-        "segments": 14,
-        "max_segment_bytes": 74113,
-        "duration_s": 83.818667,
+        "segments": 40,
+        "max_segment_bytes": 69605,
+        "duration_s": 235.413333,
         "source": {
           "path": "es.wav",
-          "sha256": "sha256:a0c6613e005c8a6ccc75684481be58a3d9bcf738255f593ba235324cb0375563"
+          "sha256": "sha256:bbc478e863ecefbde0c6094ea0730b7bb1fc16517aa15fab1ed74dca990ea5a9"
         },
         "encoder_delay_samples": 2112
       }
@@ -262,20 +262,20 @@
     "audio_duration_matches_video": true
   },
   "publication": {
-    "canonical": "https://strataeditor.dev/video/one-neuron/v2/",
+    "canonical": "https://strataeditor.dev/video/one-neuron/v3/",
     "source": {
       "repo": "tejaswigowda/renders",
-      "tag": "one-neuron/v2",
+      "tag": "one-neuron/v3",
       "path": "one-neuron"
     },
     "mirrors": [
-      "https://cdn.jsdelivr.net/gh/tejaswigowda/renders@one-neuron/v2/one-neuron/"
+      "https://cdn.jsdelivr.net/gh/tejaswigowda/renders@one-neuron/v3/one-neuron/"
     ],
     "target": "generic",
     "constraints": {
       "max_file_bytes": 20971520,
       "target_segment_s": 6
     },
-    "size_bytes": 64504570
+    "size_bytes": 187115145
   }
 }

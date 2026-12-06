@@ -1,39 +1,111 @@
 WEBVTT
 
 NOTE
-cues            sha256:2bb69b8462835671b892df84811c6d2369807dbb2f59b6113d4095add3550b89
-structure       sha256:de3bafbcc5dbc43d546f5b7787b5f9bf1924cff32000ef1ec81b4a26a130decc
+cues            sha256:4fc3d1a0007bd08b7d105feebb714171d9a5cb7c1342b0fd96f4de7415fceaa9
+structure       sha256:ecc59d2e5f5b022b3afab2e836f78966a7755f72fb3b868101dc2fbf0d6ce030
 source          manual
 language        en
 ids             none
 exporter        strata-export/1.2.0
 
-00:00:01.300 --> 00:00:07.700
-One artificial neuron adds up its inputs and fires if the total is big enough.
+00:00:01.000 --> 00:00:08.200
+Today's AI is built from one tiny part, repeated millions of times: an artificial neuron.
 
-00:00:08.000 --> 00:00:14.100
-With two inputs, each pattern is a corner of a square, and a neuron is one straight cut.
+00:00:08.300 --> 00:00:15.200
+It weighs a few signals, adds them up, and answers one question: yes or no?
 
-00:00:14.400 --> 00:00:22.100
-Every cut lights up one pattern. Fourteen of the sixteen can be made this way.
+00:00:15.300 --> 00:00:20.200
+How many answers can one neuron give? Start in two-D.
 
-00:00:22.700 --> 00:00:29.800
-But light two opposite corners, and no cut works.
+00:00:20.300 --> 00:00:28.400
+Start with yes and no as one and zero. George Boole made logic into algebra in 1854.
 
-00:00:30.100 --> 00:00:37.100
-Both pairs share the same middle point, so no cut can put them on different sides.
+00:00:28.500 --> 00:00:34.900
+In 1937, Shannon showed it describes switches. Computers grew from that.
 
-00:00:37.800 --> 00:00:44.500
-With three inputs the corners make a cube, and the cut becomes a tilted plane.
+00:00:35.000 --> 00:00:42.200
+A truth table lists every way to set the inputs. Two inputs give four rows.
 
-00:00:44.800 --> 00:00:57.300
-Each plane is one neuron. A hundred and four of the two hundred and fifty-six patterns can be made.
+00:00:42.300 --> 00:00:49.100
+AND says yes only when both are one. Its answers fill the last column.
 
-00:00:58.600 --> 00:01:06.200
-Add inputs, and the count explodes.
+00:00:49.200 --> 00:00:55.600
+Now turn each row into a place: the four corners of a square.
 
-00:01:06.600 --> 00:01:15.800
-Nine inputs were counted in two thousand and six. Ten, in twenty twenty-six: about 4.7 sextillion.
+00:00:55.700 --> 00:01:02.500
+Every truth table lights up some corners. There are sixteen ways to do it.
 
-00:01:17.600 --> 00:01:21.700
+00:01:02.600 --> 00:01:10.300
+A neuron is one straight cut. The corners on the bright side are its yes answers.
+
+00:01:10.400 --> 00:01:16.300
+Move the cut for a different neuron: AND, OR, NOR and more.
+
+00:01:16.400 --> 00:01:21.400
+Fourteen of the sixteen can be made with one cut.
+
+00:01:21.500 --> 00:01:28.300
+Now light two opposite corners: x or y, but not both. No cut works.
+
+00:01:28.400 --> 00:01:34.800
+Seen straight on, you can see why. Both pairs share the same middle point.
+
+00:01:34.900 --> 00:01:40.800
+So no straight cut can split them. That is a complete proof.
+
+00:01:40.900 --> 00:01:47.700
+In 1969, a famous book made this the best-known limit of one neuron.
+
+00:01:47.800 --> 00:01:54.600
+Two neurons can do it together. The corners between the two cuts light up.
+
+00:01:54.700 --> 00:02:01.000
+Real AI stacks neurons in layers. Many layers make a deep neural network.
+
+00:02:01.100 --> 00:02:09.300
+Deep learning means finding the weights, millions of them, by training the network on examples.
+
+00:02:09.400 --> 00:02:16.600
+With three inputs, the corners make a cube, and the cut becomes a tilted plane.
+
+00:02:16.700 --> 00:02:20.400
+Weights can differ: x counts twice.
+
+00:02:20.500 --> 00:02:28.200
+One plane can make a hundred and four of the two hundred and fifty-six patterns.
+
+00:02:28.300 --> 00:02:33.300
+Each new input doubles the corners, and the count explodes.
+
+00:02:33.400 --> 00:02:38.400
+Eight by 1970. Nine by 2006.
+
+00:02:38.500 --> 00:02:43.500
+Ten, in 2026: about four point seven sextillion.
+
+00:02:43.600 --> 00:02:50.200
+This is basic math, not a new product. But it touches three Arizona strengths.
+
+00:02:50.300 --> 00:02:58.200
+One neuron's rule can be built into a chip as a threshold gate: less power, less space.
+
+00:02:58.300 --> 00:03:06.400
+At ASU, Sarma Vrudhula's group designs these chips, and released every gate rule up to nine inputs.
+
+00:03:06.500 --> 00:03:14.400
+Genes switch each other on and off, and scientists model each switch with a weighted rule.
+
+00:03:14.500 --> 00:03:23.400
+The list gives biotech labs every rule to test models against. It is a tool, not a treatment.
+
+00:03:23.500 --> 00:03:31.900
+A neuron is the smallest building block of AI, and now we know exactly what one can do.
+
+00:03:32.000 --> 00:03:41.900
+A smarter method finished in about a hundred and thirty-seven hours on ordinary processors, about thirty times cheaper.
+
+00:03:42.000 --> 00:03:46.600
+Eleven inputs? The race is on.
+
+00:03:46.700 --> 00:03:49.300
 Made with Strata.
