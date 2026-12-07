@@ -1,135 +1,231 @@
 1
-00:00:01,000 --> 00:00:08,200
-Today's AI is built from one tiny part, repeated millions of times: an artificial neuron.
+00:00:01,000 --> 00:00:08,425
+Today's AI is built from one tiny part, repeated millions of times.
 
 2
-00:00:08,300 --> 00:00:15,200
-It weighs a few signals, adds them up, and answers one question: yes or no?
+00:00:08,825 --> 00:00:12,975
+That part is the artificial neuron.
 
 3
-00:00:15,300 --> 00:00:20,200
-How many answers can one neuron give? Start in two-D.
+00:00:13,675 --> 00:00:21,150
+It weighs a few signals, adds them up, and answers one question: yes or no?
 
 4
-00:00:20,300 --> 00:00:28,400
-Start with yes and no as one and zero. George Boole made logic into algebra in 1854.
+00:00:21,850 --> 00:00:26,025
+How many answers can one neuron give?
 
 5
-00:00:28,500 --> 00:00:34,900
-In 1937, Shannon showed it describes switches. Computers grew from that.
+00:00:26,425 --> 00:00:29,375
+Let's start in two-D.
 
 6
-00:00:35,000 --> 00:00:42,200
-A truth table lists every way to set the inputs. Two inputs give four rows.
+00:00:30,400 --> 00:00:34,800
+Start with yes and no as one and zero.
 
 7
-00:00:42,300 --> 00:00:49,100
-AND says yes only when both are one. Its answers fill the last column.
+00:00:35,200 --> 00:00:41,825
+George Boole made logic into algebra in 1854.
 
 8
-00:00:49,200 --> 00:00:55,600
-Now turn each row into a place: the four corners of a square.
+00:00:43,075 --> 00:00:49,500
+In 1937, Claude Shannon showed it describes switches.
 
 9
-00:00:55,700 --> 00:01:02,500
-Every truth table lights up some corners. There are sixteen ways to do it.
+00:00:49,900 --> 00:00:53,525
+Digital computers grew from that.
 
 10
-00:01:02,600 --> 00:01:10,300
-A neuron is one straight cut. The corners on the bright side are its yes answers.
+00:00:56,050 --> 00:01:01,175
+A truth table lists every way to set the inputs.
 
 11
-00:01:10,400 --> 00:01:16,300
-Move the cut for a different neuron: AND, OR, NOR and more.
+00:01:01,575 --> 00:01:05,025
+Two inputs give four rows.
 
 12
-00:01:16,400 --> 00:01:21,400
-Fourteen of the sixteen can be made with one cut.
+00:01:07,025 --> 00:01:11,275
+AND says yes only when both are one.
 
 13
-00:01:21,500 --> 00:01:28,300
-Now light two opposite corners: x or y, but not both. No cut works.
+00:01:11,675 --> 00:01:15,400
+Its answers fill the last column.
 
 14
-00:01:28,400 --> 00:01:34,800
-Seen straight on, you can see why. Both pairs share the same middle point.
+00:01:17,425 --> 00:01:23,575
+Now turn each row into a place: the four corners of a square.
 
 15
-00:01:34,900 --> 00:01:40,800
-So no straight cut can split them. That is a complete proof.
+00:01:24,500 --> 00:01:28,950
+Every truth table lights up some corners.
 
 16
-00:01:40,900 --> 00:01:47,700
-In 1969, a famous book made this the best-known limit of one neuron.
+00:01:29,350 --> 00:01:32,850
+There are sixteen ways to do it.
 
 17
-00:01:47,800 --> 00:01:54,600
-Two neurons can do it together. The corners between the two cuts light up.
+00:01:33,875 --> 00:01:37,575
+A neuron is one straight cut.
 
 18
-00:01:54,700 --> 00:02:01,000
-Real AI stacks neurons in layers. Many layers make a deep neural network.
+00:01:37,975 --> 00:01:43,075
+The corners on the bright side are its yes answers.
 
 19
-00:02:01,100 --> 00:02:09,300
-Deep learning means finding the weights, millions of them, by training the network on examples.
+00:01:43,775 --> 00:01:50,325
+Move the cut, and you get a different neuron: AND, OR, NOR and more.
 
 20
-00:02:09,400 --> 00:02:16,600
-With three inputs, the corners make a cube, and the cut becomes a tilted plane.
+00:01:51,075 --> 00:01:56,475
+Fourteen of the sixteen can be made with one cut.
 
 21
-00:02:16,700 --> 00:02:20,400
-Weights can differ: x counts twice.
+00:01:57,275 --> 00:02:03,675
+Now light two opposite corners: x or y, but not both.
 
 22
-00:02:20,500 --> 00:02:28,200
-One plane can make a hundred and four of the two hundred and fifty-six patterns.
+00:02:04,075 --> 00:02:06,775
+No cut works.
 
 23
-00:02:28,300 --> 00:02:33,300
-Each new input doubles the corners, and the count explodes.
+00:02:07,475 --> 00:02:11,350
+Seen straight on, you can see why.
 
 24
-00:02:33,400 --> 00:02:38,400
-Eight by 1970. Nine by 2006.
+00:02:11,750 --> 00:02:15,825
+Both pairs share the same middle point.
 
 25
-00:02:38,500 --> 00:02:43,500
-Ten, in 2026: about four point seven sextillion.
+00:02:16,725 --> 00:02:20,425
+So no straight cut can split them.
 
 26
-00:02:43,600 --> 00:02:50,200
-This is basic math, not a new product. But it touches three Arizona strengths.
+00:02:20,825 --> 00:02:23,975
+That is a complete proof.
 
 27
-00:02:50,300 --> 00:02:58,200
-One neuron's rule can be built into a chip as a threshold gate: less power, less space.
+00:02:25,575 --> 00:02:33,975
+In 1969, a famous book made this the best-known limit of one neuron.
 
 28
-00:02:58,300 --> 00:03:06,400
-At ASU, Sarma Vrudhula's group designs these chips, and released every gate rule up to nine inputs.
+00:02:35,275 --> 00:02:38,900
+Two neurons can do it together.
 
 29
-00:03:06,500 --> 00:03:14,400
-Genes switch each other on and off, and scientists model each switch with a weighted rule.
+00:02:39,300 --> 00:02:43,425
+The corners between the two cuts light up.
 
 30
-00:03:14,500 --> 00:03:23,400
-The list gives biotech labs every rule to test models against. It is a tool, not a treatment.
+00:02:44,575 --> 00:02:49,875
+That is why real AI stacks neurons in layers.
 
 31
-00:03:23,500 --> 00:03:31,900
-A neuron is the smallest building block of AI, and now we know exactly what one can do.
+00:02:50,275 --> 00:02:54,650
+Many layers make a deep neural network.
 
 32
-00:03:32,000 --> 00:03:41,900
-A smarter method finished in about a hundred and thirty-seven hours on ordinary processors, about thirty times cheaper.
+00:02:55,350 --> 00:03:04,175
+Deep learning means finding the weights, millions of them, by training the network on examples.
 
 33
-00:03:42,000 --> 00:03:46,600
-Eleven inputs? The race is on.
+00:03:05,525 --> 00:03:13,150
+With three inputs, the corners make a cube, and the cut becomes a tilted plane.
 
 34
-00:03:46,700 --> 00:03:49,300
-Made with Strata.
+00:03:14,050 --> 00:03:16,950
+The weights can differ.
+
+35
+00:03:17,350 --> 00:03:20,675
+Here, x counts twice.
+
+36
+00:03:21,375 --> 00:03:28,875
+One plane can make a hundred and four of the two hundred and fifty-six patterns.
+
+37
+00:03:29,575 --> 00:03:35,500
+Each new input doubles the corners, and the count explodes.
+
+38
+00:03:36,250 --> 00:03:41,175
+Eight inputs were counted by 1970.
+
+39
+00:03:41,575 --> 00:03:45,600
+Nine took until 2006.
+
+40
+00:03:46,300 --> 00:03:55,125
+Ten inputs were counted in 2026: about four point seven sextillion patterns.
+
+41
+00:03:55,850 --> 00:04:00,300
+This is basic math, not a new product.
+
+42
+00:04:00,700 --> 00:04:04,850
+But it touches three Arizona strengths.
+
+43
+00:04:05,600 --> 00:04:12,100
+One neuron's rule can be built into a chip as a threshold gate.
+
+44
+00:04:12,500 --> 00:04:16,350
+That means less power and less space.
+
+45
+00:04:18,325 --> 00:04:24,025
+At ASU, Sarma Vrudhula's group designs these chips.
+
+46
+00:04:24,425 --> 00:04:29,575
+It released every gate rule up to nine inputs.
+
+47
+00:04:30,275 --> 00:04:34,050
+Genes switch each other on and off.
+
+48
+00:04:34,450 --> 00:04:39,575
+Scientists model each switch with a weighted rule.
+
+49
+00:04:42,000 --> 00:04:48,850
+The list gives biotech labs every rule to test models against.
+
+50
+00:04:49,250 --> 00:04:52,900
+It is a tool, not a treatment.
+
+51
+00:04:54,575 --> 00:04:59,950
+A neuron is the smallest building block of AI.
+
+52
+00:05:00,350 --> 00:05:04,450
+Now we know exactly what one can do.
+
+53
+00:05:05,150 --> 00:05:14,500
+A smarter method finished in about a hundred and thirty-seven hours on ordinary processors.
+
+54
+00:05:14,900 --> 00:05:18,750
+That is about thirty times cheaper.
+
+55
+00:05:19,450 --> 00:05:22,300
+Eleven inputs?
+
+56
+00:05:22,700 --> 00:05:25,575
+Nobody knows yet.
+
+57
+00:05:25,975 --> 00:05:28,750
+The race is on.
+
+58
+00:05:29,450 --> 00:05:33,000
+This film was made with Strata.
