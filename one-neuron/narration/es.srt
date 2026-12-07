@@ -1,135 +1,227 @@
 1
-00:00:01,000 --> 00:00:08,200
-La IA de hoy se construye con una pieza diminuta, repetida millones de veces: una neurona artificial.
+00:00:01,000 --> 00:00:08,150
+La IA de hoy se construye con una pieza diminuta, repetida millones de veces.
 
 2
-00:00:08,300 --> 00:00:15,200
-Pesa unas cuantas señales, las suma, y responde una pregunta: ¿sí o no?
+00:00:08,550 --> 00:00:12,550
+Esa pieza es la neurona artificial.
 
 3
-00:00:15,300 --> 00:00:20,200
-¿Cuántas respuestas da una neurona? Empecemos en dos dimensiones.
+00:00:13,675 --> 00:00:20,150
+Pesa unas cuantas señales, las suma, y responde una pregunta: ¿sí o no?
 
 4
-00:00:20,300 --> 00:00:28,400
-Empecemos con sí y no como uno y cero. George Boole convirtió la lógica en álgebra en mil ochocientos cincuenta y cuatro.
+00:00:21,850 --> 00:00:25,950
+¿Cuántas respuestas puede dar una neurona?
 
 5
-00:00:28,500 --> 00:00:34,900
-En mil novecientos treinta y siete, Shannon lo aplicó a interruptores. Nacieron las computadoras.
+00:00:26,350 --> 00:00:29,700
+Empecemos en dos dimensiones.
 
 6
-00:00:35,000 --> 00:00:42,200
-Una tabla de verdad enumera todas las formas de fijar las entradas. Dos entradas dan cuatro filas.
+00:00:30,400 --> 00:00:34,700
+Empecemos con sí y no como uno y cero.
 
 7
-00:00:42,300 --> 00:00:49,100
-La operación Y dice que sí solo cuando ambas son uno. Sus respuestas llenan la última columna.
+00:00:35,100 --> 00:00:42,375
+George Boole convirtió la lógica en álgebra en mil ochocientos cincuenta y cuatro.
 
 8
-00:00:49,200 --> 00:00:55,600
-Ahora convierte cada fila en un lugar: las cuatro esquinas de un cuadrado.
+00:00:43,075 --> 00:00:50,500
+En mil novecientos treinta y siete, Claude Shannon mostró que describe interruptores.
 
 9
-00:00:55,700 --> 00:01:02,500
-Cada tabla de verdad ilumina algunas esquinas. Hay dieciséis maneras de hacerlo.
+00:00:50,900 --> 00:00:55,350
+De ahí crecieron las computadoras digitales.
 
 10
-00:01:02,600 --> 00:01:10,300
-Una neurona es un corte recto. Las esquinas del lado brillante son sus respuestas sí.
+00:00:56,050 --> 00:01:02,450
+Una tabla de verdad enumera todas las formas de fijar las entradas.
 
 11
-00:01:10,400 --> 00:01:16,300
-Mueve el corte y tendrás otra neurona: AND, OR, NOR y más.
+00:01:02,850 --> 00:01:06,325
+Dos entradas dan cuatro filas.
 
 12
-00:01:16,400 --> 00:01:21,400
-Catorce de las dieciséis se pueden hacer con un solo corte.
+00:01:07,025 --> 00:01:12,075
+La operación Y dice que sí solo cuando ambas son uno.
 
 13
-00:01:21,500 --> 00:01:28,300
-Ahora ilumina dos esquinas opuestas: x o y, pero no ambas. Ningún corte funciona.
+00:01:12,475 --> 00:01:16,725
+Sus respuestas llenan la última columna.
 
 14
-00:01:28,400 --> 00:01:34,800
-Visto de frente, se entiende por qué. Ambos pares comparten el mismo punto medio.
+00:01:17,425 --> 00:01:23,800
+Ahora convierte cada fila en un lugar: las cuatro esquinas de un cuadrado.
 
 15
-00:01:34,900 --> 00:01:40,800
-Así que ningún corte recto puede separarlos. Esa es una prueba completa.
+00:01:24,500 --> 00:01:29,325
+Cada tabla de verdad ilumina algunas esquinas.
 
 16
-00:01:40,900 --> 00:01:47,700
-En mil novecientos sesenta y nueve, un libro famoso lo convirtió en el límite más conocido de una neurona.
+00:01:29,725 --> 00:01:33,175
+Hay dieciséis maneras de hacerlo.
 
 17
-00:01:47,800 --> 00:01:54,600
-Dos neuronas pueden hacerlo juntas. Se iluminan las esquinas entre los dos cortes.
+00:01:33,875 --> 00:01:37,500
+Una neurona es un corte recto.
 
 18
-00:01:54,700 --> 00:02:01,000
-La IA real apila neuronas en capas. Muchas capas forman una red neuronal profunda.
+00:01:37,900 --> 00:01:42,925
+Las esquinas del lado brillante son sus respuestas sí.
 
 19
-00:02:01,100 --> 00:02:09,300
-El aprendizaje profundo consiste en encontrar los pesos, millones de ellos, entrenando la red con ejemplos.
+00:01:43,775 --> 00:01:50,375
+Mueve el corte y obtendrás otra neurona: AND, OR, NOR y más.
 
 20
-00:02:09,400 --> 00:02:16,600
-Con tres entradas, las esquinas forman un cubo, y el corte se vuelve un plano inclinado.
+00:01:51,075 --> 00:01:56,575
+Catorce de las dieciséis se pueden hacer con un solo corte.
 
 21
-00:02:16,700 --> 00:02:20,400
-Los pesos pueden diferir: x cuenta el doble.
+00:01:57,275 --> 00:02:03,125
+Ahora ilumina dos esquinas opuestas: x o y, pero no ambas.
 
 22
-00:02:20,500 --> 00:02:28,200
-Un plano puede hacer ciento cuatro de los doscientos cincuenta y seis patrones.
+00:02:03,525 --> 00:02:06,375
+Ningún corte funciona.
 
 23
-00:02:28,300 --> 00:02:33,300
-Cada nueva entrada duplica las esquinas, y la cuenta se dispara.
+00:02:07,475 --> 00:02:11,125
+Visto de frente, se entiende por qué.
 
 24
-00:02:33,400 --> 00:02:38,400
-Ocho entradas, en mil novecientos setenta. Nueve, en dos mil seis.
+00:02:11,525 --> 00:02:16,025
+Ambos pares comparten el mismo punto medio.
 
 25
-00:02:38,500 --> 00:02:43,500
-Diez, en dos mil veintiséis: unos cuatro mil setecientos trillones.
+00:02:16,725 --> 00:02:21,225
+Así que ningún corte recto puede separarlos.
 
 26
-00:02:43,600 --> 00:02:50,200
-Esto es matemática básica, no un producto nuevo. Pero toca tres fortalezas de Arizona.
+00:02:21,625 --> 00:02:24,875
+Esa es una prueba completa.
 
 27
-00:02:50,300 --> 00:02:58,200
-La regla de una neurona se puede integrar en un chip como una compuerta de umbral: menos energía, menos espacio.
+00:02:25,575 --> 00:02:34,575
+En mil novecientos sesenta y nueve, un libro famoso lo convirtió en el límite más conocido de una neurona.
 
 28
-00:02:58,300 --> 00:03:06,400
-En ASU, el grupo de Sarma Vrudhula diseña estos chips y publicó todas las reglas de compuerta de hasta nueve entradas.
+00:02:35,275 --> 00:02:39,025
+Dos neuronas pueden hacerlo juntas.
 
 29
-00:03:06,500 --> 00:03:14,400
-Los genes se activan y desactivan entre sí, y los científicos modelan cada interruptor con una regla ponderada.
+00:02:39,425 --> 00:02:43,875
+Se iluminan las esquinas entre los dos cortes.
 
 30
-00:03:14,500 --> 00:03:23,400
-La lista da a los laboratorios de biotecnología todas las reglas para probar sus modelos. Es una herramienta, no un tratamiento.
+00:02:44,575 --> 00:02:49,200
+Por eso la IA real apila neuronas en capas.
 
 31
-00:03:23,500 --> 00:03:31,900
-Una neurona es el bloque más pequeño de la IA, y ahora sabemos exactamente qué puede hacer una.
+00:02:49,600 --> 00:02:54,325
+Muchas capas forman una red neuronal profunda.
 
 32
-00:03:32,000 --> 00:03:41,900
-Un método más inteligente terminó en unas ciento treinta y siete horas con procesadores comunes, unas treinta veces más barato.
+00:02:55,350 --> 00:03:04,825
+El aprendizaje profundo consiste en encontrar los pesos, millones de ellos, entrenando la red con ejemplos.
 
 33
-00:03:42,000 --> 00:03:46,600
-¿Once entradas? Nadie lo sabe. La carrera empieza.
+00:03:05,525 --> 00:03:13,350
+Con tres entradas, las esquinas forman un cubo, y el corte se vuelve un plano inclinado.
 
 34
-00:03:46,700 --> 00:03:49,300
-Hecho con Strata.
+00:03:14,050 --> 00:03:16,950
+Los pesos pueden diferir.
+
+35
+00:03:17,350 --> 00:03:20,450
+Aquí, x cuenta el doble.
+
+36
+00:03:21,375 --> 00:03:28,100
+Un plano puede hacer ciento cuatro de los doscientos cincuenta y seis patrones.
+
+37
+00:03:29,575 --> 00:03:35,550
+Cada nueva entrada duplica las esquinas, y la cuenta se dispara.
+
+38
+00:03:36,250 --> 00:03:41,400
+Ocho entradas se contaron en mil novecientos setenta.
+
+39
+00:03:41,800 --> 00:03:45,600
+Nueve tardaron hasta dos mil seis.
+
+40
+00:03:46,300 --> 00:03:55,150
+Diez entradas se contaron en dos mil veintiséis: unos cuatro mil setecientos trillones de patrones.
+
+41
+00:03:55,850 --> 00:04:00,600
+Esto es matemática básica, no un producto nuevo.
+
+42
+00:04:01,000 --> 00:04:04,900
+Pero toca tres fortalezas de Arizona.
+
+43
+00:04:05,600 --> 00:04:12,350
+La regla de una neurona se puede integrar en un chip como una compuerta de umbral.
+
+44
+00:04:12,750 --> 00:04:17,625
+Eso significa menos energía y menos espacio.
+
+45
+00:04:18,325 --> 00:04:23,500
+En ASU, el grupo de Sarma Vrudhula diseña estos chips.
+
+46
+00:04:23,900 --> 00:04:29,375
+Publicó todas las reglas de compuerta de hasta nueve entradas.
+
+47
+00:04:30,275 --> 00:04:34,650
+Los genes se activan y desactivan entre sí.
+
+48
+00:04:35,050 --> 00:04:41,300
+Los científicos modelan cada interruptor con una regla ponderada.
+
+49
+00:04:42,000 --> 00:04:49,825
+La lista da a los laboratorios de biotecnología todas las reglas para probar sus modelos.
+
+50
+00:04:50,225 --> 00:04:53,875
+Es una herramienta, no un tratamiento.
+
+51
+00:04:54,575 --> 00:05:03,175
+Una neurona es el bloque más pequeño de la IA, y ahora sabemos exactamente qué puede hacer una.
+
+52
+00:05:05,150 --> 00:05:13,850
+Un método más inteligente terminó en unas ciento treinta y siete horas con procesadores comunes.
+
+53
+00:05:14,250 --> 00:05:18,325
+Eso es unas treinta veces más barato.
+
+54
+00:05:19,450 --> 00:05:21,575
+¿Once entradas?
+
+55
+00:05:21,975 --> 00:05:24,900
+Nadie lo sabe todavía.
+
+56
+00:05:25,300 --> 00:05:28,175
+La carrera ha comenzado.
+
+57
+00:05:29,450 --> 00:05:33,100
+Esta película se hizo con Strata.
