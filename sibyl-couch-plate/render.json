@@ -1,0 +1,181 @@
+{
+  "version": 2,
+  "scene": {
+    "repo": "tejaswigowda/renders",
+    "file": "plate.mp4",
+    "branch": "main",
+    "commit": null,
+    "hash": "sha256:f1f6f79451ee9f426a6832aa64a4cc3be8789fcd88ef6cff6a713cefe11f7b00"
+  },
+  "render": {
+    "mode": "offline",
+    "determinism": {
+      "frames": false,
+      "bytes": false,
+      "reasons": {
+        "frames": [
+          "the time-source audit did not pass",
+          "no per-frame hashes were made, so the claim cannot be checked",
+          "not verified: the shuffled-order test was not run (set Verify to all frames)"
+        ],
+        "bytes": [
+          "a hardware encoder was chosen: its bytes are not promised to repeat (a choice; the frames are unaffected)",
+          "the frames are not established as deterministic"
+        ]
+      },
+      "verification": null
+    },
+    "encoder": {
+      "kind": "hardware",
+      "name": "uploaded avc1 video (plate.mp4)",
+      "version": null,
+      "settings_hash": null,
+      "threads": null,
+      "config": null,
+      "stage": "master"
+    },
+    "renderer": "upload",
+    "device": "webcodecs",
+    "fps": 30,
+    "frames": 63,
+    "frame_range": [
+      0,
+      62
+    ],
+    "duration_s": 2.1,
+    "width": 1920,
+    "height": 1080,
+    "seed": null,
+    "exporter": "strata-export/1.2.0",
+    "rendered_at": "2026-12-17T16:48:16.533Z",
+    "time_source_audit": {
+      "document": "guides/TIME_SOURCES.md",
+      "passed": false,
+      "confirmed": [],
+      "live_when_present": []
+    }
+  },
+  "outputs": {
+    "master": "master.m3u8",
+    "renditions": [
+      {
+        "name": "1080p30",
+        "width": 1920,
+        "height": 1080,
+        "bitrate_kbps": 3500,
+        "playlist": "1080p30/index.m3u8",
+        "segments": 1,
+        "max_segment_bytes": 970666,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Chromium 150",
+          "settings_hash": "sha256:fe3f536a98049c264267fee8bec72620419844d83aa032338646b5352cfa3465",
+          "threads": null,
+          "config": {
+            "codec": "avc1.640028",
+            "width": 1920,
+            "height": 1080,
+            "bitrate": 3500000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      },
+      {
+        "name": "720p30",
+        "width": 1280,
+        "height": 720,
+        "bitrate_kbps": 1800,
+        "playlist": "720p30/index.m3u8",
+        "segments": 1,
+        "max_segment_bytes": 504471,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Chromium 150",
+          "settings_hash": "sha256:7b2d4357ad7591988ff1201601e51fe78ccf1ea200bafe49a17e695a0d1d85b4",
+          "threads": null,
+          "config": {
+            "codec": "avc1.64001f",
+            "width": 1280,
+            "height": 720,
+            "bitrate": 1800000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      },
+      {
+        "name": "480p30",
+        "width": 854,
+        "height": 480,
+        "bitrate_kbps": 900,
+        "playlist": "480p30/index.m3u8",
+        "segments": 1,
+        "max_segment_bytes": 256671,
+        "encoder": {
+          "kind": "hardware",
+          "name": "WebCodecs VideoEncoder (H.264)",
+          "version": "Chromium 150",
+          "settings_hash": "sha256:d03f24b0ca1945b518c92b6a8aa9e7973ffbb2cd6234a8e92b94289bb775117c",
+          "threads": null,
+          "config": {
+            "codec": "avc1.64001f",
+            "width": 854,
+            "height": 480,
+            "bitrate": 900000,
+            "framerate": 30,
+            "avc": {
+              "format": "avc"
+            },
+            "latencyMode": "quality",
+            "hardwareAcceleration": "no-preference",
+            "keyEvery": 60
+          },
+          "stage": "ladder",
+          "input": "master"
+        }
+      }
+    ],
+    "poster": "poster.jpg",
+    "captions": null,
+    "caption_tracks": [],
+    "manifest": {
+      "path": "files.sha256",
+      "algorithm": "sha256"
+    },
+    "audio": null,
+    "audio_present": false,
+    "audio_absence": "The uploaded video has no audio track. The master declares no audio group and no audio codec."
+  },
+  "checks": {
+    "segments_under_20mb": true,
+    "files_under_100mb": true,
+    "frame_count_matches_duration": true,
+    "encoder_recorded_per_rendition": true,
+    "master_matches_audio": true
+  },
+  "publication": {
+    "storage": "renders-repo",
+    "repo": "tejaswigowda/renders",
+    "path": "sibyl-couch-plate",
+    "tag": "sibyl-couch-plate/v1",
+    "url": "https://cdn.jsdelivr.net/gh/tejaswigowda/renders@sibyl-couch-plate/v1/sibyl-couch-plate/",
+    "size_bytes": 1933644
+  }
+}
